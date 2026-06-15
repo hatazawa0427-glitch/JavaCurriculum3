@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Question2 {
 
 	public static void main(String[] args) {
-		// TODO 自動生成されたメソッド・スタブ
+		
 
 		//Q1
 		int score = 75;
@@ -45,7 +45,6 @@ public class Question2 {
 
 		//Q5
 		Scanner sc = new Scanner(System.in);
-		//int num = sc.nextInt();
 		int num = Integer.parseInt(sc.nextLine());
 
 		if (num > 0) {
@@ -57,7 +56,7 @@ public class Question2 {
 		}
 
 		//Q6
-		//int value = sc.nextInt();
+		
 		int value = Integer.parseInt(sc.nextLine());
 		if (value % 2 == 0) {
 			System.out.println("偶数です");
@@ -66,7 +65,7 @@ public class Question2 {
 		}
 
 		//Q7
-		//int score2 = sc.nextInt();
+		
 		int score2 = Integer.parseInt(sc.nextLine());
 		if (score2 >= 90) {
 			System.out.println("優");
